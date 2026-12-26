@@ -1,0 +1,79 @@
+$ python acceptance/integrity.py
+PASS hashes=32 requirements=9 rubric=100
+[exit 0]
+
+$ Godot_v4.5.1-stable_win64_console.exe --version
+4.5.1.stable.official.f62fdbde1
+[exit 0]
+
+$ python --version
+Python 3.13.14
+[exit 0]
+
+$ Godot_v4.5.1-stable_win64_console.exe --headless --path starter --quit-after 6
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+[exit 0]
+
+$ Godot_v4.5.1-stable_win64_console.exe --headless --path reference --quit-after 6
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+[exit 0]
+
+$ Godot_v4.5.1-stable_win64_console.exe --headless --path reference --script res://verify.gd
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+MAP 1 PAR 6 EXPANDED 171 PLAY RRUUUU WIN true
+MAP 2 PAR 7 EXPANDED 569 PLAY RRFUUUU WIN true
+MAP 3 PAR 8 EXPANDED 848 PLAY LLLULFLU WIN true
+MAP 4 PAR 10 EXPANDED 1766 PLAY LULULFRRDD WIN true
+MAP 5 PAR 12 EXPANDED 1399 PLAY LDDLLLULLFUR WIN true
+MAP 6 PAR 14 EXPANDED 3809 PLAY DRDLLDLFLLFDRR WIN true
+MAP 7 PAR 17 EXPANDED 3586 PLAY URRUURUFLLDRUUUFR WIN true
+MAP 8 PAR 24 EXPANDED 3165 PLAY DDFLLLURFUULUDRDRDDFRRRR WIN true
+MAP 9 PAR 24 EXPANDED 4094 PLAY ULLFRRURULLDDLLLDLDFDRDR WIN true
+VERDICT  maps=9 moves=122 checks=552 failed=0
+[exit 0]
+
+$ Godot_v4.5.1-stable_win64_console.exe --headless --path reference --script res://playtest.gd
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+UI  boards=9 checks=55 failed=0
+[exit 0]
+
+$ Godot_v4.5.1-stable_win64_console.exe --headless --path reference --script res://crosscheck.gd
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+CROSS  probes=54 checks=538 failed=0
+[exit 0]
+
+$ Godot_v4.5.1-stable_win64_console.exe --headless --path reference --script res://pointer.gd
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+POINTER checks=9 failed=0
+[exit 0]
+
+$ python acceptance/generate.py
+Still water RRUUUU 313
+Change the wind RRFUUUU 888
+Two shores LLLULFLU 904
+Amber locks LULULFRRDD 2608
+Drawbridge LDDLLLULLFUR 1872
+Still embers DRDLLDLFLLFDRR 3996
+The north pass URRUURUFLLDRUUUFR 4031
+Fire and frost DDFLLLURFUULUDRDRDDFRRRR 3360
+Home by moonlight ULLFRRURULLDDLLLDLDFDRDR 4213
+PASS maps and paths reproduce for seed 1913
+[exit 0]
+
+$ python acceptance/oracle.py
+BOARD 1 reachable=2244 no_path=0 par=6 probes=6
+BOARD 2 reachable=2244 no_path=0 par=7 probes=6
+BOARD 3 reachable=1860 no_path=0 par=8 probes=6
+BOARD 4 reachable=3308 no_path=0 par=10 probes=6
+BOARD 5 reachable=3082 no_path=0 par=12 probes=6
+BOARD 6 reachable=5318 no_path=0 par=14 probes=6
+BOARD 7 reachable=4820 no_path=0 par=17 probes=6
+BOARD 8 reachable=4156 no_path=0 par=24 probes=6
+BOARD 9 reachable=4242 no_path=0 par=24 probes=6
+PASS reachable=31274 no_path=0 probes=54
+fixtures SHA256 21b35fd7a988408bafcfdbbd11ee1fd6cb4d8da1b98c8ea5f0e008fbbedad77e
+[exit 0]

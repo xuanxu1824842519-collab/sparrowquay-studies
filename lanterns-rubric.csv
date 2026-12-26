@@ -1,0 +1,14 @@
+需求,评分项,初态与操作,可核验通过条件,分值,证据入口
+R01,工程及地图,分别启动两工程并由第一关进入第九关,无缺失依赖且起点和轴及机关位按图重置,3,starter 项目与 reference/playtest.gd
+R02,反射方向,在空地分别向上下左右移动再按 F 复测,琥珀顺向且青灯只反转指定轴的分量,12,reference/crosscheck.gd 与试玩2
+R02,计步和翻轴,开局翻轴并撤回，持续按方向键,翻轴只变轴且只记一步，长按不生成多步,8,reference/playtest.gd 与试玩1
+R03,双目标碰撞,一灯受阻及相邻对穿和隔一格相向,单独受阻可动另一方，同格及交换整步拒绝，无效步不入栈,10,reference/verify.gd
+R04,同帧开闸,在同一回合踩机关并尝试穿门，再测试错色,按旧闸判定且只由对应灯激活，走开后保持,10,reference/crosscheck.gd 与试玩3
+R05,撤销,按有效路线逐步撤销再执行，另在胜利后按 Z,恢复两个位置及轴与门和计数，胜利可退回,10,reference/verify.gd 与 reference/pointer.gd
+R05,重置,第六关 DRDLL 后按 H 再按 R,双门关闭，提示与历史清空，关号不变,5,reference/playtest.gd 与试玩4
+R06,终局条件,对齐目标后分别测试缺一机关及全机关,仅双灯到位且全开时结关，胜后移动和翻轴不能继续计步,7,reference/crosscheck.gd 与 reference/verify.gd
+R06,整轮进度,九关输入正常序列并逐关确认,每关留会话最佳且最后返回第一关，不可未过关跳关,8,reference/playtest.gd 与试玩5
+R07,任意状态提示,在54组抽样状态运行求解和执行返回路径,状态不变，最短距离匹配独立反向图，正常执行达到终点,11,acceptance/oracle.py 与 reference/crosscheck.gd
+R07,失败与提示失效,构造两盏灯都被隔墙锁死的图并在普通图翻轴,无解可退出且原提示在状态改变后消失,4,reference/crosscheck.gd 与 reference/playtest.gd
+R08,视觉与操作,分别用键和屏幕按钮完成首关，检查第六关,颜色和形状可辨，步数目标轴和门可读，按钮与按键效果一致,7,reference/pointer.gd 与试玩1和4
+R09,可达性及来源,核对地图和路线，读取环境和来源文件,九个最短步数与给定一致，依赖齐全，权利范围清楚，均可复跑,5,acceptance/generate.py 和 acceptance/oracle.py 及 rights/ORIGIN.md
