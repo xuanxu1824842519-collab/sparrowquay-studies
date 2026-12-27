@@ -1,0 +1,17 @@
+SHA256 verified 789 of 789
+S01 1 76 checked
+S02 77 134 checked
+S03 135 192 checked
+S04 193 244 checked
+S05 245 302 checked
+S06 303 342 checked
+S07 343 403 checked
+S08 404 465 checked
+S09 466 530 checked
+S10 531 587 checked
+S11 588 647 checked
+S12 648 720 checked
+PASS 720 RGB16 frames / 24 fps / 30 seconds / 12 shots / 36 rerender pairs
+
+PASS full window check of transformed per-part boxes against the two apertures.
+PASS camera, framing, crew and input contact
