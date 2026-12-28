@@ -1,5 +1,7 @@
 # 《末班换乘》　30 秒　12 镜
 
+> **2026-12-28 校验表更新**  已移除 PNG 元数据中的本地路径。像素与成片均保持不变。请弃用旧包，从原地址重新下载工程包和 12 个镜头包，用[新版 SHA256SUMS.txt](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/SHA256SUMS.txt) 核验，解压到新目录。
+
 [直接观看全片 · 960 × 540](https://raw.githubusercontent.com/xuanxu1824842519-collab/sparrowquay-studies/68104b0d499a160a65636f3f3214009a9692405d/LastTrain.mp4) · [下载 720p 母版 · 27.5 MB](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-Master.mp4) · [工程与 720p 母版 · 45.2 MB](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-Project.zip) · [全部原图](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/tag/lasttrain-v1)
 
 **先看成片。** 解压主包后，打开 `LastTrain/07_output/LastTrain.mp4`。主包自带原速 1280 × 720 成片，在线审片为同一版本的低码率副本。无声，24 帧/秒。
@@ -51,19 +53,19 @@
 
 | 文件 | 字节 | SHA-256 |
 |---|---:|---|
-| [LastTrain-Project.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-Project.zip) | 45,212,861 | `c3777093de9e8ae5c5955bf388a626e1efbace27bb56a5b0ce650fc367f38e51` |
-| [LastTrain-S01.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S01.zip) | 200,331,067 | `05e0281444cae230f812ff6bf6b9cd10cce7c22703e004b4b071876cf167adb9` |
-| [LastTrain-S02.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S02.zip) | 213,588,736 | `0509ba50774233da6c3991f9172b6f8101545c51bc46d41990fac6d2c31e993a` |
-| [LastTrain-S03.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S03.zip) | 230,651,184 | `94a69248fdc92b7160badeacc57be5eb58bcad35750ca6e9b2c08fce8be17626` |
-| [LastTrain-S04.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S04.zip) | 183,755,831 | `e0d05d53df13621bb0e01c36d6e88c76be8b93dfecb23430ef4bacbe4d5aea57` |
-| [LastTrain-S05.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S05.zip) | 282,169,646 | `f8033ba6f83dfb4a049adb724f81b31b2f61e04e611c20ef4482ebb38587e933` |
-| [LastTrain-S06.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S06.zip) | 205,642,046 | `29945fdb1eab343e2ccc453104f67dd6200bf0ff2d567b8ea23eebacf879ddc1` |
-| [LastTrain-S07.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S07.zip) | 271,703,553 | `df127eef15afc901d93831e26d0bd5811ba6dc01ef4723147ef3a6ed6e1aacb2` |
-| [LastTrain-S08.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S08.zip) | 219,582,134 | `a766366cce4bed6d89edf2baac30b285991a34619363b1f05635911c43ed1370` |
-| [LastTrain-S09.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S09.zip) | 205,760,532 | `01d51ae03f8f936b704688a4adb20c8982f9c2fc90d514fea702271c8a537f22` |
-| [LastTrain-S10.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S10.zip) | 272,745,248 | `174c35c6462e14932091d7033e57d596811915175728992b18df02510efc3aec` |
-| [LastTrain-S11.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S11.zip) | 342,574,632 | `115a67a8277b386e87eb5fbdba0c8847b13e48c288e5842f46d32c11d6859650` |
-| [LastTrain-S12.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S12.zip) | 493,789,392 | `9d7d089aa82caff2fe97bbed2126eac0fdc908532aad489c1c4505a913ed7ecf` |
+| [LastTrain-Project.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-Project.zip) | 45,208,882 | `0ba2fa322bd19a4d1b3221451feeb1489aff848843cbd61cde5ff7de32938edb` |
+| [LastTrain-S01.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S01.zip) | 200,325,259 | `71711d331af118b3ac4f899e7bffed2af6090db51bfafd5ab0a54045a0783e41` |
+| [LastTrain-S02.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S02.zip) | 213,582,807 | `394f03f1d831d03fdb406b7b31dc6950af0e5f31df226d5c9a9e94f2fa6fa728` |
+| [LastTrain-S03.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S03.zip) | 230,644,771 | `587bdbafef15e6d39ec2352ef3ae3b7937ceeb51e049ebc0c7a7a27b788d3830` |
+| [LastTrain-S04.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S04.zip) | 183,750,386 | `33ae26b046a6769a2a24b41b797a80c6b71a34b1a21ffd7d982d590f2e933a95` |
+| [LastTrain-S05.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S05.zip) | 282,161,781 | `62d74d1537e51bb0244340052820983f93977e2abce4803d8446eafd6d3a0423` |
+| [LastTrain-S06.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S06.zip) | 205,636,480 | `24f1298bab7f7c2417002e09264b38542a2f3751d6447933df1f06ce2e141f5f` |
+| [LastTrain-S07.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S07.zip) | 271,695,930 | `bf38a8be520bb44e5d26d71d526383dcf72025da9beb9498a851043bcf352b8b` |
+| [LastTrain-S08.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S08.zip) | 219,576,205 | `1093a539bcb6b7c93bcba8f82a8145fd046c422b65c05c6ddd7d3a30362b40d2` |
+| [LastTrain-S09.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S09.zip) | 205,754,724 | `a12a36da8a69064ffcb5249901a00ccea7d700d1ea6740caf5f48edbce8e10a0` |
+| [LastTrain-S10.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S10.zip) | 272,737,625 | `c462b6ad0f3dd7e8f279cfaa20afbe7f3ffcfb2d7f10e2ce34f134fb5fd1587e` |
+| [LastTrain-S11.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S11.zip) | 342,565,194 | `8f0bc11881d460f2f4c31bd7a0e28b3c1c80ca4ca889c8538e5eff5ff5293f07` |
+| [LastTrain-S12.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/lasttrain-v1/LastTrain-S12.zip) | 493,775,719 | `4bd68ce066378411b7bf1c2b640d602e2cc71d35b9c24f0627516509bb1b3d24` |
 
 合并后，在 `LastTrain` 目录内执行以下命令。第一条按总清单核对文件，第二条从原生工程读取场景。命令中的 `blender` 可改成本机程序路径。
 

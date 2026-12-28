@@ -1,5 +1,7 @@
 # 《越过九号闸》　30 秒　12 镜
 
+> **2026-12-28 校验表更新**  已移除 PNG 元数据中的本地路径。像素与成片均保持不变。请弃用旧包，从原地址重新下载工程包和 12 个镜头包，用[新版 SHA256SUMS.txt](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/SHA256SUMS.txt) 核验，解压到新目录。
+
 [播放 30 秒无声成片](https://raw.githubusercontent.com/xuanxu1824842519-collab/sparrowquay-studies/5318d090476213bae0c721516f2cc76e1549a5fc/Sundog.mp4) · [下载可编辑工程与预览](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-Project.zip) · [获取全部 720 帧](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/tag/sundog-v1)
 
 废弃铸造厂里，巡逻机器人的红光扫到无人机。少年低头压下双摇杆，小飞机贴地钻过下落的九号闸，随即侧倾爬升，穿出圆形风道。可以直接从 12.6 秒的操控动作看到 17.5 秒过闸，再跳到 23.2 秒看穿环。
@@ -49,19 +51,19 @@
 
 | 文件 | 字节 | SHA-256 |
 |---|---:|---|
-| [Sundog-Project.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-Project.zip) | 39,911,417 | `dbe04d3a45db5b8096d71e729816862d55315930fd2e0899054a64d5f52974d8` |
-| [Sundog-S01.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S01.zip) | 347,346,629 | `d458d60b5ea7133276af72f9c38dcbb969d1350d6ae298c099676a80e7493a0d` |
-| [Sundog-S02.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S02.zip) | 251,216,584 | `18c08891aff524f8effb8d2b6f5d93ae7b61c181e73693c44a94f084c20cf71b` |
-| [Sundog-S03.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S03.zip) | 245,227,779 | `d9ca2b31bc5c4a6724ce9c4921ca770d320854fdd85c6e49b51e145b425f40a8` |
-| [Sundog-S04.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S04.zip) | 223,673,532 | `88a2b5d7addc0b47af47e1de9d8d3441c0cd0c6c36f3bfc8e5ff0fd7898894ad` |
-| [Sundog-S05.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S05.zip) | 257,618,317 | `6e18a23d2c882915cc69f3bbe182c7917090bebfca86cde2a1577f2e4405fb47` |
-| [Sundog-S06.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S06.zip) | 170,542,670 | `36ecfbc718ccb9716934eea2b7d7bb1ec2c0294f7aac23c10775be0bba26ec81` |
-| [Sundog-S07.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S07.zip) | 270,483,128 | `513d3f4a2b686e95b9a927db7f51d6ecc16fc3b7fb46d4cbff486d793727999c` |
-| [Sundog-S08.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S08.zip) | 275,556,887 | `c1e71db16acd503ed656e311b23a6f6980ddd1359198c83c27476c2aebcae32e` |
-| [Sundog-S09.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S09.zip) | 280,478,208 | `643d4908d9e4e3e4701f5691a1550b2f4e3ea2d82136caf45b525d0f1bc6574c` |
-| [Sundog-S10.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S10.zip) | 243,344,843 | `9e544846d337999c4ea235f3af85c29b468b013faa384931159b2ec5a2300622` |
-| [Sundog-S11.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S11.zip) | 258,527,315 | `068e7332a418bf05078272fb2a1443c974fe07770490f8e2a5b64562f8fb1a85` |
-| [Sundog-S12.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S12.zip) | 309,875,089 | `6586f2e310b878091d7977de88dd9c1ffeaf2f26898f716069212100e3a4788c` |
+| [Sundog-Project.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-Project.zip) | 39,907,448 | `ec3c588894f5fe056eba3e8795bc6bf140ed9dec9ac0bb44e230cb2495c04823` |
+| [Sundog-S01.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S01.zip) | 347,337,965 | `b6f1e4734b5adfeccce447f3fc032ca8c6c56ea6bbb26b52a6e6c93e8b88f32e` |
+| [Sundog-S02.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S02.zip) | 251,209,972 | `dff5a7e01cd7713676c5a5c3987541c4abfd2e060136f210c8368b8f8e3b01fe` |
+| [Sundog-S03.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S03.zip) | 245,221,167 | `ae6c9a0b89bef4f0407dbf6a73c175cd918a008d96dd304691040fc1c87e4d83` |
+| [Sundog-S04.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S04.zip) | 223,667,604 | `3f1521f827e8700d49b38f702830b9feb1985acdbd3092816f0d23362c27d611` |
+| [Sundog-S05.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S05.zip) | 257,611,705 | `fb2c2bf51af934753e526e1fa985cc91051f35399b2f8daf4019a083915ad9df` |
+| [Sundog-S06.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S06.zip) | 170,538,110 | `77f1870be7dc3a5ab96ccc4881945e9d94ac27b7f1a37d15ce9004f95ae338d7` |
+| [Sundog-S07.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S07.zip) | 270,476,174 | `5afc9bf9b76e0dc58c4b9635c6ec1a1ff0f2b301384c5fed7c0c4f43285a8ce4` |
+| [Sundog-S08.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S08.zip) | 275,548,653 | `8fa2cd9376c1554aac697ba0d2098be4856ea51f5a499cbfc2ae64c03064b3cb` |
+| [Sundog-S09.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S09.zip) | 280,469,368 | `07bba30dd15d99b4e556ff520543252c8e3eed495e3f9c4ece65251cfc5d8455` |
+| [Sundog-S10.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S10.zip) | 243,337,091 | `841a302ecd49c331bfd6c0532abe2bf9bdfa3c77e0222913a713e11d6cc84c9f` |
+| [Sundog-S11.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S11.zip) | 258,519,155 | `9055c3974b424d706870f702458c202a3a8016d8cd519b7b59a8c3ae5413ebed` |
+| [Sundog-S12.zip](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/Sundog-S12.zip) | 309,865,161 | `402d7bd342ea96a680f4a7d8cf610c1b349374564afddb0e709cac94f7c3762f` |
 
 [校验文件](https://github.com/xuanxu1824842519-collab/sparrowquay-studies/releases/download/sundog-v1/SHA256SUMS.txt)可与本页表格逐项比对。解压后，在 Sundog 目录中用 Python 3.10 或更新版本执行以下命令。只解压主包时可在末尾添加 `--no-frames`。
 
