@@ -1,0 +1,16 @@
+SHA256 verified 791 of 791
+S01 1 48 checked
+S02 49 97 checked
+S03 98 150 checked
+S04 151 195 checked
+S05 196 260 checked
+S06 261 306 checked
+S07 307 369 checked
+S08 370 418 checked
+S09 419 466 checked
+S10 467 529 checked
+S11 530 607 checked
+S12 608 720 checked
+PASS 720 RGB16 frames / 24 fps / 30 seconds / 12 shots / 36 rerender pairs
+
+PASS 720 frames / 12 cuts / 30 bones / 70 consecutive grip samples. Measurements in metres and degrees.
